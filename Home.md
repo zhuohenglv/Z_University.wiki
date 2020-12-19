@@ -10,9 +10,9 @@
 
 ### Best Practices
 
-#### 2020.12  Basic Calculator
-#### 2021.01  Advanced Calculator
-#### 2021.02  Review and Refactor Calculator Code 
+####  2020.12  Basic Calculator
+####  2021.01  Advanced Calculator
+####  2021.02  Review and Refactor Calculator Code 
 
 
 
