@@ -1,6 +1,7 @@
 ### Reading Plan
 #### 2020.11  《Linux命令行与shell脚本编程大全》https://item.jd.com/12010266.html
-#### 2020.12  《CSAPP:Computer Systems: A Programmer's Perspective:深入理解计算机系统》
+#### 2020.12  《CSAPP:Computer Systems: A Programmer's Perspective:深入理解计算机系统》 
+     http://csapp.cs.cmu.edu/3e/home.html
 #### 2021.01  《JAVA核心技术-基础知识卷一》，《深入理解计算机系统》
 ####  2021.02  《JAVA核心技术-基础知识卷一》
 ####  2021.03  《Clean Code》  https://item.jd.com/46401025666.html
