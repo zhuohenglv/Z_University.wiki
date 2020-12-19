@@ -31,6 +31,6 @@
 
 ***
 ### Daily Leetcode
-#### https://leetcode-cn.com/
-#### https://www.topcoder.com/
+#### Leetcode: https://leetcode-cn.com/
+#### Topcoder: https://www.topcoder.com/
 
