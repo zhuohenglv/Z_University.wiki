@@ -1,12 +1,18 @@
-会议纪要-2020.12.19
-1.  深入理解计算机系统；
-2.  JAVA核心技术，基础知识卷1 https://item.jd.com/12759308.html
-3. CASE01 计算器,2020.12.20-2021.01.03
-4. Github 加组   zhuohenglv@gmail.com
-5. 注册账号https://leetcode-cn.com/，每日一题，21天挑战，12.21号开始；
+读书计划
+2020.12  《深入理解计算机系统》
+2021.01  《JAVA核心技术-基础知识卷一》，《深入理解计算机系统》
+2021.02  《JAVA核心技术-基础知识卷一》
+2021.03  《Clean Code》  https://item.jd.com/46401025666.html
+2021.03  《Clean Code》
+2021.04  《Refactoring》
+2021.04  《Refactoring》
 
-需要解决的问题：
- 1. 统一开发工具：idea;
- 2. google,查资料；
- 3.先设计界面（swing）=》参数（POST/GET）=〉服务端（运算）；
- 4. 2020.12.21 20:00讨论一下思路和解决方案，构思（设计）=》编码；
+
+Best Practices
+
+2020.12  Basic Calculator
+2021.01  Advanced Calculator
+2021.02  Review and Refactor Calculator Code 
+
+
+
