@@ -30,7 +30,7 @@
 
 
 ***
-### Daily Leetcode
+### Daily Leetcode（Data Structures and Algorithms）
 #### Leetcode: https://leetcode-cn.com/
 #### Topcoder: https://www.topcoder.com/
 
