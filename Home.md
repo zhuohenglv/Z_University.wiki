@@ -47,3 +47,5 @@
     https://dl.acm.org/conference/sosp
 #### SIGMOD
     https://2021.sigmod.org/
+#### MIT 6.824
+    https://pdos.csail.mit.edu/6.824/
