@@ -11,7 +11,7 @@
 ####  2021.06  《SCJP》
 ####  2021.07  《数据库》
 ####  2021.08  《Unix环境高级编程》
-####  2021.09  《系统思考》 https://item.jd.com/1285636261.html
+####  2021.09  《系统思考: SEEING THE FOREST FOR THE TRESS 》 https://item.jd.com/1285636261.html
 ####  2021.10  《现代操作系统》https://item.jd.com/12139635.html
 ####  2021.11  《现代操作系统》
 ####  2021.12  《设计模式》
