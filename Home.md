@@ -32,6 +32,8 @@
 
 ***
 ### Daily Leetcode（Data Structures and Algorithms）
+#### 基础算法：
+    https://ipads.se.sjtu.edu.cn/pub/courses
 #### Leetcode: https://leetcode-cn.com/
 #### Topcoder: https://www.topcoder.com/
 
